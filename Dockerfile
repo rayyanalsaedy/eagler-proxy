@@ -7,6 +7,6 @@ RUN H="fill.papermc.io/v3/projects/velocity" && \
     curl -sSL "$URL" -o velocity.jar
 COPY plugins /proxy/plugins
 COPY velocity.toml /proxy/velocity.toml
+ENV PORT=8081
 EXPOSE 8081
 CMD ["java", "-Xmx350M", "-jar", "velocity.jar"]
-
