@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /proxy
 RUN apk add --no-cache curl jq
 RUN H="fill.papermc.io/v3/projects/velocity" && \
@@ -9,3 +9,4 @@ COPY plugins /proxy/plugins
 COPY velocity.toml /proxy/velocity.toml
 EXPOSE 8081
 CMD ["java", "-Xmx350M", "-jar", "velocity.jar"]
+
