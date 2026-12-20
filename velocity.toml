@@ -6,7 +6,7 @@ online-mode = false
 player-info-forwarding-mode = "none"
 
 [servers]
-lobby = "pearleye.aternos.host:40792"
+lobby = "162.55.100.208:24339"
 try = ["lobby"]
 
 [forced-hosts]
