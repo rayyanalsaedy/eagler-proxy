@@ -1,3 +1,3 @@
 listener_01:
-  address: 0.0.0.0:10000
+  address: 0.0.0.0:8081
   max_players: 20
