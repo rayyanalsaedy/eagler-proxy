@@ -1,4 +1,4 @@
-FFROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:21-jre-alpine
 WORKDIR /proxy
 RUN apk add --no-cache curl jq
 RUN H="fill.papermc.io/v3/projects/velocity" && \
