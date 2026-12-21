@@ -1,6 +1,4 @@
-FROM python:3.11-alpine
-RUN pip install --no-cache-dir websockify
-ENV PORT=25577
+FROM alpine:latest
+RUN apk add --no-cache socat
 EXPOSE 25577
-CMD ["websockify", "0.0.0.0:25577", "162.55.100.208:24339"]
-
+CMD ["socat", "TCP-LISTEN:25577,fork,reuseaddr", "TCP:195.201.153.149:20070"]
