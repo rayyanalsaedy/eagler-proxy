@@ -6,7 +6,7 @@ online-mode = false
 player-info-forwarding-mode = "none"
 
 [servers]
-lobby = "162.55.100.208:24339"
+lobby = "195.201.153.149:20070"
 try = ["lobby"]
 
 [forced-hosts]
