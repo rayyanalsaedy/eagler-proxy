@@ -1,12 +1,13 @@
 config-version = "2.7"
-bind = "0.0.0.0:25577"
-motd = "Eaglercraft 26.4 Proxy"
+bind = "0.0.0.0:10000"
+motd = "8B9B Crossplay"
 show-max-players = 20
 online-mode = false
+force-key-authentication = false
 player-info-forwarding-mode = "none"
 
 [servers]
-lobby = "195.201.153.149:20070"
-try = ["lobby"]
+lobby = "8b9b.falixsrv.me:20070"
+try = [ "lobby" ]
 
 [forced-hosts]
